@@ -1,0 +1,17 @@
+Windows Registry Editor Version 5.00
+
+; Right-click on a folder
+[HKEY_CLASSES_ROOT\Directory\shell\AndroidStudio]
+@="Open with Android Studio"
+"Icon"="\"C:\\Program Files\\Android\\Android Studio\\bin\\studio64.exe\",0"
+
+[HKEY_CLASSES_ROOT\Directory\shell\AndroidStudio\command]
+@="\"C:\\Program Files\\Android\\Android Studio\\bin\\studio64.exe\" \"%1\""
+
+; Right-click inside an open folder's empty background
+[HKEY_CLASSES_ROOT\Directory\Background\shell\AndroidStudio]
+@="Open with Android Studio"
+"Icon"="\"C:\\Program Files\\Android\\Android Studio\\bin\\studio64.exe\",0"
+
+[HKEY_CLASSES_ROOT\Directory\Background\shell\AndroidStudio\command]
+@="\"C:\\Program Files\\Android\\Android Studio\\bin\\studio64.exe\" \"%V\""

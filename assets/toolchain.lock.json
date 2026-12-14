@@ -1,0 +1,139 @@
+{
+  "schema": 2,
+  "note": "Supported tools and verified download information for XEasyStudio.",
+  "tools": {
+    "xcross": {
+      "name": "XEasy engine (xcross)",
+      "version": null,
+      "pending": "follows the latest release of github.com/Abdelrahman1atef/xcross-studio (first: v2.0.9-xs.3, 2026-11-13): each download is checked against that release's SHA256SUMS.txt, and Studio asks to update when a newer release is out",
+      "sha256": null,
+      "size": 40000000
+    },
+    "vs": {
+      "name": "Visual Studio Build Tools",
+      "what": "Microsoft's compiler and Windows SDK, which Swift links against.",
+      "version": null,
+      "pending": "Microsoft serves one current 2022 (17.x) bootstrapper; any Visual Studio 2022 with the C++ x64 tools counts as installed",
+      "admin": true,
+      "method": "vsBootstrapper",
+      "installedSize": "about 4 GB",
+      "windows": {
+        "x64": {
+          "url": "https://aka.ms/vs/17/release/vs_BuildTools.exe",
+          "size": 4474072,
+          "signer": "O=Microsoft Corporation"
+        },
+        "arm64": {
+          "url": "https://aka.ms/vs/17/release/vs_BuildTools.exe",
+          "size": 4474072,
+          "signer": "O=Microsoft Corporation"
+        }
+      },
+      "arguments": ["--passive", "--wait", "--norestart", "--add", "Microsoft.VisualStudio.Component.Windows11SDK.22621", "--add", "Microsoft.VisualStudio.Component.VC.Tools.x86.x64"],
+      "argumentsArm64": ["--add", "Microsoft.VisualStudio.Component.VC.Tools.ARM64"]
+    },
+    "swift": {
+      "name": "Swift toolchain (Windows)",
+      "what": "The Swift compiler that builds your app's native iOS code.",
+      "version": "6.4.2",
+      "method": "exe",
+      "windows": {
+        "x64": {
+          "url": "https://download.swift.org/swift-6.4.2-release/windows10/swift-6.4.2-RELEASE/swift-6.4.2-RELEASE-windows10.exe",
+          "size": 2098337696,
+          "signer": "O=Apple Inc."
+        },
+        "arm64": {
+          "url": "https://download.swift.org/swift-6.4.2-release/windows10-arm64/swift-6.4.2-RELEASE/swift-6.4.2-RELEASE-windows10-arm64.exe",
+          "size": 1625671688,
+          "signer": "O=Apple Inc."
+        }
+      },
+      "arguments": ["/quiet", "/norestart"]
+    },
+    "llvm": {
+      "name": "LLVM (iOS clang, ld64.lld)",
+      "what": "The compiler and linker that make the iOS binary.",
+      "version": "23.1.4",
+      "admin": true,
+      "method": "msi",
+      "windows": {
+        "x64": {
+          "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-23.1.4/LLVM-23.1.4-win64.msi",
+          "size": 639641329,
+          "sha256": "15e49aca3540991a6f28a0e57babab67da82155c4f73f79dd5e8666a851f9127"
+        },
+        "arm64": {
+          "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-23.1.4/LLVM-23.1.4-woa64.msi",
+          "size": 578085019,
+          "sha256": "b484f54264400f0a75b63704b1068da8086f0b14625575f6efea08813109b068"
+        }
+      },
+      "arguments": ["/quiet", "/norestart"]
+    },
+    "flutter": {
+      "name": "Flutter SDK",
+      "what": "The Flutter version xcross builds your project with.",
+      "version": "3.47.0",
+      "engine": "5f77625673248ee5846fbcaf5d3e1a3878386fd7",
+      "method": "xcrossFlutterSdk",
+      "installedSize": "about 1.5 GB"
+    },
+    "darwinSdk": {
+      "name": "Darwin SDK bundle",
+      "version": "27.1",
+      "source": "Xcode_27.1.xip (provided by the owner)"
+    },
+    "python": {
+      "name": "Python",
+      "what": "Runs pymobiledevice3, which talks to your iPhone over USB.",
+      "version": "3.14.0",
+      "method": "exe",
+      "windows": {
+        "x64": {
+          "url": "https://www.python.org/ftp/python/3.14.0/python-3.14.0-amd64.exe",
+          "size": 29900480,
+          "signer": "O=Python Software Foundation"
+        },
+        "arm64": {
+          "url": "https://www.python.org/ftp/python/3.14.0/python-3.14.0-arm64.exe",
+          "size": 29192120,
+          "signer": "O=Python Software Foundation"
+        }
+      },
+      "arguments": ["/quiet", "InstallAllUsers=0", "InstallLauncherAllUsers=0", "PrependPath=1", "Include_launcher=1", "Include_test=0"]
+    },
+    "pymobiledevice3": {
+      "name": "pymobiledevice3",
+      "what": "Installs and starts your app on the iPhone.",
+      "version": "11.49.1",
+      "method": "pip",
+      "size": 30000000
+    },
+    "git": {
+      "name": "Git",
+      "what": "Downloads the Flutter SDK; Flutter also needs it to run.",
+      "version": "2.56.1",
+      "admin": true,
+      "method": "inno",
+      "installedSize": "about 400 MB",
+      "windows": {
+        "x64": {
+          "url": "https://github.com/git-for-windows/git/releases/download/v2.56.1.windows.1/Git-2.56.1-64-bit.exe",
+          "size": 66870448,
+          "sha256": "c330c72e10b408cc39994bfefdb63542b0d93d21699325c3e0bd874af8a5a559"
+        },
+        "arm64": {
+          "url": "https://github.com/git-for-windows/git/releases/download/v2.56.1.windows.1/Git-2.56.1-arm64.exe",
+          "size": 64405736,
+          "sha256": "6fe770b534a459d1158011e6ec0cd8390a3bcf44e542bee9e9a650310e111234"
+        }
+      },
+      "arguments": ["/VERYSILENT", "/NORESTART", "/NOCANCEL", "/SP-", "/SUPPRESSMSGBOXES", "/o:PathOption=Cmd"]
+    },
+    "appleMobileDevice": {
+      "name": "Apple Mobile Device Service",
+      "detectOnly": true
+    }
+  }
+}

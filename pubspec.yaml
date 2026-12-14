@@ -1,0 +1,51 @@
+﻿name: xeasy_studio
+description: "XEasy Studio: build, sign and release Flutter apps for iPhone from Windows."
+publish_to: "none"
+version: 2.1.0+7
+
+environment:
+  sdk: ">=3.13.0 <4.0.0"
+
+dependencies:
+  diff_match_patch: 0.4.1
+  file_selector: ^1.1.0
+  flutter:
+    sdk: flutter
+  flutter_pty: 0.4.2
+  path: ^1.9.1
+  re_editor: 0.10.0
+  re_highlight: 0.0.3
+  watcher: 1.2.1
+  webview_windows: 0.4.0
+  xterm: 4.0.0
+  yaml: 3.1.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  integration_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/brand/
+    - assets/toolchain.lock.json
+    - assets/fonts/Inter-OFL.txt
+    - assets/fonts/JetBrainsMono-OFL.txt
+  fonts:
+    - family: Inter
+      fonts:
+        - asset: assets/fonts/Inter-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/Inter-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/Inter-SemiBold.ttf
+          weight: 600
+    - family: JetBrainsMono
+      fonts:
+        - asset: assets/fonts/JetBrainsMono-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/JetBrainsMono-Medium.ttf
+          weight: 500
