@@ -2,6 +2,8 @@
 
 XEasyStudio is a desktop app for preparing Flutter projects and building, signing, installing, and debugging iOS apps with XCross.
 
+Website: [xeasystudio.vercel.app](https://xeasystudio.vercel.app/)
+
 ## XCross CLI
 
 XEasyStudio uses the separately distributed `xcross` command-line program. It launches the CLI as a child process; the CLI executable is not bundled with this repository. Install XCross from its [official installation guide](https://xcross.sh/docs/installation/) or download a release from [the XCross GitHub repository](https://github.com/arxdeus/xcross/releases), then select the installed executable in Studio Settings.
